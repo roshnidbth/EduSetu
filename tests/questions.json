@@ -1,0 +1,153 @@
+{
+  "about": "Questions a student might ask, with the lessons that answer them. 'tune' was used while adjusting the search. 'check' was kept aside and only measured afterwards. The questions in 'other' have no answer in the lessons.",
+  "en": {
+    "tune": {
+      "What is a variable?": ["algebra/variables"],
+      "how do i solve an equation": ["algebra/linear", "algebra/quadratic"],
+      "why does a rolling ball stop": ["physics/newton"],
+      "difference between speed and velocity": ["physics/motion"],
+      "what is kinetic energy": ["physics/energy"],
+      "why does a straw look bent in water": ["physics/light"],
+      "what is oportunity cost": ["economics/basics"],
+      "what happens when there is a shortage": ["economics/equilibrium"],
+      "is rent a fixed cost": ["economics/production"],
+      "why is the fourth sweet less enjoyable": ["economics/consumer"]
+    },
+    "check": {
+      "what does 5n mean": ["algebra/variables"],
+      "what is the quadratic formula": ["algebra/quadratic"],
+      "how do I find the slope of a line": ["algebra/functions"],
+      "how to multiply two polynomials": ["algebra/polynomials"],
+      "what is accelaration": ["physics/motion"],
+      "newtons third law": ["physics/newton"],
+      "why is there no sound in space": ["physics/waves"],
+      "how does a mirror work": ["physics/light"],
+      "why do people buy less when the price goes up": ["economics/supply"],
+      "what is marginal utility": ["economics/consumer"]
+    },
+    "other": {
+      "tune": ["What is the capital of France?", "who won the cricket world cup", "how do I cook rice"],
+      "check": ["when did India become independent", "what is photosynthesis", "tell me a joke"]
+    }
+  },
+  "hi": {
+    "tune": {
+      "चर क्या होता है?": ["algebra/variables"],
+      "समीकरण कैसे हल करें": ["algebra/linear", "algebra/quadratic"],
+      "लुढ़कती गेंद क्यों रुक जाती है": ["physics/newton"],
+      "चाल और वेग में क्या अंतर है": ["physics/motion"],
+      "गतिज ऊर्जा क्या है": ["physics/energy"],
+      "पानी में स्ट्रॉ मुड़ी हुई क्यों दिखती है": ["physics/light"],
+      "अवसर लागत किसे कहते हैं": ["economics/basics"],
+      "दाम बढ़ने पर लोग कम क्यों खरीदते हैं": ["economics/supply"],
+      "स्थिर लागत का उदाहरण": ["economics/production"],
+      "सीमांत उपयोगिता क्या है": ["economics/consumer"]
+    },
+    "check": {
+      "व्यंजक किसे कहते हैं": ["algebra/variables"],
+      "द्विघात सूत्र क्या है": ["algebra/quadratic"],
+      "रेखा की ढाल कैसे पता करें": ["algebra/functions"],
+      "बहुपदों का गुणा कैसे करते हैं": ["algebra/polynomials"],
+      "त्वरण का सूत्र बताइए": ["physics/motion"],
+      "न्यूटन का तीसरा नियम समझाइए": ["physics/newton"],
+      "अंतरिक्ष में आवाज़ क्यों नहीं सुनाई देती": ["physics/waves"],
+      "अपवर्तन क्या होता है": ["physics/light"],
+      "बाज़ार में संतुलन कब होता है": ["economics/equilibrium"],
+      "दुर्लभता का मतलब क्या है": ["economics/basics"]
+    },
+    "other": {
+      "tune": ["फ़्रांस की राजधानी क्या है", "क्रिकेट विश्व कप किसने जीता", "चावल कैसे पकाएँ"],
+      "check": ["भारत कब आज़ाद हुआ", "प्रकाश संश्लेषण क्या है", "मुझे एक चुटकुला सुनाओ"]
+    }
+  },
+  "bn": {
+    "tune": {
+      "চলরাশি কাকে বলে?": ["algebra/variables"],
+      "সমীকরণ কীভাবে সমাধান করব": ["algebra/linear", "algebra/quadratic"],
+      "গড়িয়ে যাওয়া বল থেমে যায় কেন": ["physics/newton"],
+      "দ্রুতি আর বেগের পার্থক্য কী": ["physics/motion"],
+      "গতিশক্তি কী": ["physics/energy"],
+      "জলের মধ্যে স্ট্র বাঁকা দেখায় কেন": ["physics/light"],
+      "সুযোগ ব্যয় বলতে কী বোঝায়": ["economics/basics"],
+      "দাম বাড়লে মানুষ কম কেনে কেন": ["economics/supply"],
+      "স্থির ব্যয় কাকে বলে": ["economics/production"],
+      "প্রান্তিক উপযোগিতা কী": ["economics/consumer"]
+    },
+    "check": {
+      "ধ্রুবক কী": ["algebra/variables"],
+      "দ্বিঘাত সূত্রটা কী": ["algebra/quadratic"],
+      "রেখার ঢাল কীভাবে বের করব": ["algebra/functions"],
+      "বহুপদী কীভাবে গুণ করে": ["algebra/polynomials"],
+      "ত্বরণ কাকে বলে": ["physics/motion"],
+      "নিউটনের তৃতীয় সূত্র কী": ["physics/newton"],
+      "মহাকাশে শব্দ শোনা যায় না কেন": ["physics/waves"],
+      "আয়নায় আলো কীভাবে ফেরে": ["physics/light"],
+      "বাজারে ভারসাম্য দাম কীভাবে ঠিক হয়": ["economics/equilibrium"],
+      "দুষ্প্রাপ্যতা মানে কী": ["economics/basics"]
+    },
+    "other": {
+      "tune": ["ফ্রান্সের রাজধানী কী", "ক্রিকেট বিশ্বকাপ কে জিতেছে", "ভাত কীভাবে রান্না করে"],
+      "check": ["ভারত কবে স্বাধীন হয়", "সালোকসংশ্লেষ কী", "আমাকে একটা জোকস বলো"]
+    }
+  },
+  "ta": {
+    "tune": {
+      "மாறி என்றால் என்ன?": ["algebra/variables"],
+      "சமன்பாட்டை எப்படித் தீர்ப்பது": ["algebra/linear", "algebra/quadratic"],
+      "உருளும் பந்து ஏன் நிற்கிறது": ["physics/newton"],
+      "வேகத்துக்கும் திசைவேகத்துக்கும் என்ன வித்தியாசம்": ["physics/motion"],
+      "இயக்க ஆற்றல் என்றால் என்ன": ["physics/energy"],
+      "தண்ணீரில் ஸ்ட்ரா ஏன் வளைந்து தெரிகிறது": ["physics/light"],
+      "வாய்ப்புச் செலவு என்றால் என்ன": ["economics/basics"],
+      "விலை ஏறினால் மக்கள் ஏன் குறைவாக வாங்குகிறார்கள்": ["economics/supply"],
+      "மாறாச் செலவு என்றால் என்ன": ["economics/production"],
+      "இறுதிநிலைப் பயன்பாடு என்றால் என்ன": ["economics/consumer"]
+    },
+    "check": {
+      "மாறிலி என்றால் என்ன": ["algebra/variables"],
+      "இருபடிச் சூத்திரம் என்ன": ["algebra/quadratic"],
+      "கோட்டின் சாய்வை எப்படிக் கண்டுபிடிப்பது": ["algebra/functions"],
+      "பல்லுறுப்புக் கோவைகளை எப்படிப் பெருக்குவது": ["algebra/polynomials"],
+      "முடுக்கம் என்றால் என்ன": ["physics/motion"],
+      "நியூட்டனின் மூன்றாம் விதி": ["physics/newton"],
+      "விண்வெளியில் ஏன் சத்தம் கேட்காது": ["physics/waves"],
+      "ஒளிவிலகல் என்றால் என்ன": ["physics/light"],
+      "சமநிலை விலை எப்படி உருவாகிறது": ["economics/equilibrium"],
+      "கிடைப்பருமை என்றால் என்ன": ["economics/basics"]
+    },
+    "other": {
+      "tune": ["பிரான்சின் தலைநகரம் எது", "கிரிக்கெட் உலகக் கோப்பையை வென்றது யார்", "சாதம் எப்படிச் சமைப்பது"],
+      "check": ["இந்தியா எப்போது சுதந்திரம் பெற்றது", "ஒளிச்சேர்க்கை என்றால் என்ன", "ஒரு நகைச்சுவை சொல்"]
+    }
+  },
+  "te": {
+    "tune": {
+      "చరరాశి అంటే ఏమిటి?": ["algebra/variables"],
+      "సమీకరణాన్ని ఎలా సాధించాలి": ["algebra/linear", "algebra/quadratic"],
+      "దొర్లే బంతి ఎందుకు ఆగుతుంది": ["physics/newton"],
+      "వడికి వేగానికి తేడా ఏమిటి": ["physics/motion"],
+      "గతిశక్తి అంటే ఏమిటి": ["physics/energy"],
+      "నీటిలో స్ట్రా ఎందుకు వంగినట్టు కనిపిస్తుంది": ["physics/light"],
+      "అవకాశ వ్యయం అంటే ఏమిటి": ["economics/basics"],
+      "ధర పెరిగితే ప్రజలు ఎందుకు తక్కువ కొంటారు": ["economics/supply"],
+      "స్థిర వ్యయం అంటే ఏమిటి": ["economics/production"],
+      "ఉపాంత ప్రయోజనం అంటే ఏమిటి": ["economics/consumer"]
+    },
+    "check": {
+      "స్థిరరాశి అంటే ఏమిటి": ["algebra/variables"],
+      "వర్గ సూత్రం ఏమిటి": ["algebra/quadratic"],
+      "రేఖ వాలు ఎలా కనుక్కోవాలి": ["algebra/functions"],
+      "బహుపదులను ఎలా గుణించాలి": ["algebra/polynomials"],
+      "త్వరణం అంటే ఏమిటి": ["physics/motion"],
+      "న్యూటన్ మూడో నియమం చెప్పండి": ["physics/newton"],
+      "అంతరిక్షంలో శబ్దం ఎందుకు వినిపించదు": ["physics/waves"],
+      "వక్రీభవనం అంటే ఏమిటి": ["physics/light"],
+      "సమతౌల్య ధర ఎలా ఏర్పడుతుంది": ["economics/equilibrium"],
+      "కొరత అంటే ఏమిటి": ["economics/basics"]
+    },
+    "other": {
+      "tune": ["ఫ్రాన్స్ రాజధాని ఏది", "క్రికెట్ ప్రపంచ కప్ ఎవరు గెలిచారు", "అన్నం ఎలా వండాలి"],
+      "check": ["భారతదేశానికి స్వాతంత్ర్యం ఎప్పుడు వచ్చింది", "కిరణజన్య సంయోగక్రియ అంటే ఏమిటి", "ఒక జోక్ చెప్పు"]
+    }
+  }
+}
