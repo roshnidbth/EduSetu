@@ -1,0 +1,92 @@
+{
+  "subject": "Mathematics",
+  "title": "Algebra",
+  "about": "Use letters for numbers, solve equations and draw their graphs.",
+  "lessons": {
+    "variables": {
+      "title": "Introduction to variables",
+      "intro": "A pen costs ₹10. What you pay depends on how many pens you buy. Algebra gives you a short way to write that.",
+      "sections": [
+        { "h": "A letter stands for a number", "p": ["Call the number of pens n. The cost is then 10 × n rupees. Because n can change, it is called a **variable**.", "In algebra we leave out the × sign, so 10 × n is written 10n."] },
+        { "h": "Constants and expressions", "p": ["A number that never changes, like 10 here, is a **constant**. Put numbers, letters and signs together and you get an **expression**, such as 10n + 5.", "That could be the cost of n pens and one ₹5 eraser."] },
+        { "h": "Finding the value", "p": ["To find the value of an expression, put a number in place of the letter. If n = 3, then 10n + 5 = 10 × 3 + 5 = 35."] }
+      ],
+      "figure": { "do": "Add squares and count the sticks.", "n": "Squares", "result": "Squares: {n}. Sticks: 3 × {n} + 1 = {v}." },
+      "example": { "q": "An auto ride costs ₹30 to start and ₹15 for every kilometre. What does a ride of k kilometres cost? What about 4 km?", "steps": ["Every kilometre costs 15, so k kilometres cost 15k.", "Add the starting charge: 15k + 30.", "For 4 km, put k = 4: 15 × 4 + 30 = 90.", "The ride costs ₹90."] },
+      "points": ["A variable is a letter that stands for a number.", "5n means 5 × n.", "To find the value, put a number in place of the letter."],
+      "quiz": [
+        { "q": "What does 7m mean?", "a": ["7 + m", "7 × m", "7 − m"], "why": "When a number and a letter stand side by side, they are multiplied." },
+        { "q": "If x = 4, what is 3x + 2?", "a": ["14", "9", "36"], "why": "3 × 4 = 12, and 12 + 2 = 14." },
+        { "q": "A notebook costs ₹25. Which expression gives the cost of b notebooks and one ₹10 pen?", "a": ["25 + b + 10", "35b", "25b + 10"], "why": "b notebooks cost 25b, and the pen adds 10 once." }
+      ]
+    },
+    "linear": {
+      "title": "Linear equations",
+      "intro": "Think of an equation as a balance. Both sides weigh the same, and your job is to find the missing weight.",
+      "sections": [
+        { "h": "What is an equation?", "p": ["An **equation** says that two expressions are equal, like 2x + 3 = 11. Solving it means finding the value of x that makes it true.", "It is **linear** because x is only multiplied by a number. There is no x² or x³."] },
+        { "h": "Keep it balanced", "p": ["Whatever you do to one side, do the same to the other. You can add, subtract, multiply or divide, but never divide by zero."] },
+        { "h": "Undo it step by step", "p": ["To get x alone, undo what was done to it. First take away the number that was added. Then divide by the number in front of x."] }
+      ],
+      "figure": { "do": "Find the x that balances 2x + 3 = 11.", "x": "x", "low": "Left side: 2 × {x} + 3 = {v}. That is too light.", "high": "Left side: 2 × {x} + 3 = {v}. That is too heavy.", "equal": "Left side: 2 × {x} + 3 = {v}. Balanced! So x = {x}." },
+      "example": { "q": "Solve 3x − 4 = 11.", "steps": ["Add 4 to both sides: 3x = 15.", "Divide both sides by 3: x = 5.", "Check: 3 × 5 − 4 = 11. It works."] },
+      "points": ["Do the same thing to both sides.", "Undo adding and subtracting first, then multiplying and dividing.", "Put your answer back in to check it."],
+      "quiz": [
+        { "q": "Solve x + 7 = 12.", "a": ["x = 19", "x = 5", "x = 7"], "why": "Take 7 from both sides: x = 12 − 7 = 5." },
+        { "q": "What is a good first step to solve 5x + 2 = 17?", "a": ["Take 2 from both sides", "Divide both sides by 17", "Add 2 to both sides"], "why": "That leaves 5x = 15. Then divide by 5 to get x = 3." },
+        { "q": "Riya has ₹50. She buys 4 samosas and has ₹10 left. What does one samosa cost?", "a": ["₹15", "₹12.50", "₹10"], "why": "4s + 10 = 50, so 4s = 40 and s = 10." }
+      ]
+    },
+    "quadratic": {
+      "title": "Quadratic equations",
+      "intro": "Throw a ball and it follows a curved path. Equations with x² describe curves like that, and they can have two answers.",
+      "sections": [
+        { "h": "What makes it quadratic?", "p": ["A **quadratic equation** has an x² term, like x² − 5x + 6 = 0. The general form is ax² + bx + c = 0, where a is not zero."] },
+        { "h": "Solving with factors", "p": ["When a is 1, look for two numbers that multiply to give c and add up to b. For x² − 5x + 6 they are −2 and −3, so you can write (x − 2)(x − 3) = 0.", "If two things multiply to give zero, one of them must be zero. So x = 2 or x = 3."] },
+        { "h": "The formula that always works", "p": ["When factors are hard to see, use the **quadratic formula**: x = (−b ± √(b² − 4ac)) ÷ 2a.", "If b² − 4ac is above zero, there are two answers. If it is zero, there is one. If it is below zero, there is no real answer."] }
+      ],
+      "figure": { "do": "Change c and see where the curve y = x² − 5x + c crosses the line y = 0.", "c": "c", "two": "It crosses at x = {a} and x = {b}: two answers.", "one": "It just touches at x = {a}: one answer.", "none": "It never reaches the line: no real answer." },
+      "example": { "q": "Solve x² + 7x + 10 = 0.", "steps": ["Find two numbers that multiply to 10 and add up to 7. They are 2 and 5.", "Write it as (x + 2)(x + 5) = 0.", "So x + 2 = 0 or x + 5 = 0.", "The answers are x = −2 and x = −5."] },
+      "points": ["A quadratic equation has an x² term.", "It can have two real answers, one or none.", "Factors are quick, but the formula always works."],
+      "quiz": [
+        { "q": "Which one is a quadratic equation?", "a": ["3x + 5 = 0", "x² − 4 = 0", "x + y = 2"], "why": "It has an x² term." },
+        { "q": "What are the answers to (x − 1)(x − 4) = 0?", "a": ["x = −1 or x = −4", "x = 0 or x = 5", "x = 1 or x = 4"], "why": "Either bracket can be zero: x − 1 = 0 or x − 4 = 0." },
+        { "q": "For x² + 2x + 5 = 0, b² − 4ac = 4 − 20 = −16. What does that tell you?", "a": ["There is no real answer", "There are two answers", "The answer is −16"], "why": "A number below zero has no real square root." }
+      ]
+    },
+    "functions": {
+      "title": "Functions and graphs",
+      "intro": "Imagine a machine: you put a number in, and it gives one number back. In maths, that machine is called a function.",
+      "sections": [
+        { "h": "One input, one output", "p": ["The rule y = 2x + 1 is a **function**. Put in x = 3 and you get y = 7. The same input always gives the same output.", "It is often written f(x) = 2x + 1. Then f(3) = 7."] },
+        { "h": "Drawing the graph", "p": ["Each pair of numbers is a point: (0, 1), (1, 3), (2, 5). The first number says how far to go across, and the second how far to go up.", "Join the points. For y = 2x + 1 you get a straight line."] },
+        { "h": "Slope", "p": ["In y = mx + c, m is the **slope**: how much y changes when x goes up by 1. A bigger m makes a steeper line, and a negative m makes the line go down.", "The number c is where the line crosses the y-axis."] }
+      ],
+      "figure": { "do": "Change m and c and watch the line y = mx + c.", "m": "m (slope)", "c": "c", "result": "{eq}. When x goes up by 1, y changes by {m}. The line crosses the y-axis at {c}." },
+      "example": { "q": "A tank holds 10 litres of water. A tap adds 4 litres every minute. Write a function for the water after x minutes. How much is there after 5 minutes?", "steps": ["Start with 10 and add 4 for every minute: y = 4x + 10.", "For 5 minutes, put x = 5: y = 4 × 5 + 10 = 30.", "The tank has 30 litres. The slope, 4, tells you how fast it fills."] },
+      "points": ["A function gives one output for each input.", "Every point on a graph is a pair (x, y).", "In y = mx + c, m is the slope and c is where the line crosses the y-axis."],
+      "quiz": [
+        { "q": "If f(x) = 3x − 2, what is f(4)?", "a": ["10", "5", "14"], "why": "3 × 4 − 2 = 10." },
+        { "q": "Which line is steeper?", "a": ["y = 2x + 9", "y = 5x + 1", "Both are the same"], "why": "Its slope is 5, which is bigger than 2. The 9 only moves the other line up." },
+        { "q": "Where does y = 3x − 4 cross the y-axis?", "a": ["At 3", "At 4", "At −4"], "why": "There x = 0, so y = −4." }
+      ]
+    },
+    "polynomials": {
+      "title": "Polynomial operations",
+      "intro": "3x² + 2x + 5 is a polynomial, which means a sum of terms. You can add, subtract and multiply polynomials almost like numbers.",
+      "sections": [
+        { "h": "Terms and degree", "p": ["The **terms** of 3x² + 2x + 5 are 3x², 2x and 5. The number in front of a letter is its **coefficient**.", "The highest power is the **degree**. Here it is 2."] },
+        { "h": "Adding and subtracting", "p": ["Only like terms can be joined: x² with x², x with x, numbers with numbers. So (2x² + 3x) + (x² + 4x) = 3x² + 7x.", "When you subtract, change the sign of every term in the second bracket."] },
+        { "h": "Multiplying", "p": ["Multiply every term in the first bracket by every term in the second. Then join like terms.", "(x + 2)(x + 3) = x² + 3x + 2x + 6 = x² + 5x + 6."] }
+      ],
+      "figure": { "do": "Change the sides of the rectangle and watch its area.", "a": "a", "b": "b", "result": "(x + {a})(x + {b}) = x² + {s}x + {p}" },
+      "example": { "q": "Multiply (x + 4)(x − 2).", "steps": ["x times x is x², and x times −2 is −2x.", "4 times x is 4x, and 4 times −2 is −8.", "Put them together: x² − 2x + 4x − 8.", "Join like terms: x² + 2x − 8."] },
+      "points": ["Join only like terms.", "When you subtract, change every sign in the second bracket.", "When you multiply, every term in one bracket meets every term in the other."],
+      "quiz": [
+        { "q": "What is the degree of 4x³ + 2x − 7?", "a": ["4", "3", "2"], "why": "The highest power of x is 3." },
+        { "q": "What is (5x + 3) − (2x − 1)?", "a": ["3x + 2", "7x + 2", "3x + 4"], "why": "Taking away −1 is the same as adding 1." },
+        { "q": "What is (x + 1)(x + 5)?", "a": ["x² + 6x + 5", "x² + 5", "x² + 5x + 6"], "why": "x² + 5x + x + 5 = x² + 6x + 5." }
+      ]
+    }
+  }
+}

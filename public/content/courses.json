@@ -1,0 +1,44 @@
+{
+  "languages": [
+    { "code": "en", "name": "English", "english": "English", "letter": "A", "locale": "en-IN" },
+    { "code": "hi", "name": "हिन्दी", "english": "Hindi", "letter": "अ", "locale": "hi-IN" },
+    { "code": "bn", "name": "বাংলা", "english": "Bengali", "letter": "অ", "locale": "bn-IN" },
+    { "code": "ta", "name": "தமிழ்", "english": "Tamil", "letter": "அ", "locale": "ta-IN" },
+    { "code": "te", "name": "తెలుగు", "english": "Telugu", "letter": "అ", "locale": "te-IN" }
+  ],
+  "courses": [
+    {
+      "id": "algebra",
+      "image": "img/course-algebra.webp",
+      "lessons": [
+        { "id": "variables", "minutes": 8, "answers": [1, 0, 2], "figure": { "type": "sticks" } },
+        { "id": "linear", "minutes": 10, "answers": [1, 0, 2], "figure": { "type": "balance" } },
+        { "id": "quadratic", "minutes": 10, "answers": [1, 2, 0], "figure": { "type": "parabola" } },
+        { "id": "functions", "minutes": 10, "answers": [0, 1, 2], "figure": { "type": "line" } },
+        { "id": "polynomials", "minutes": 10, "answers": [1, 2, 0], "figure": { "type": "area" } }
+      ]
+    },
+    {
+      "id": "physics",
+      "image": "img/course-physics.webp",
+      "lessons": [
+        { "id": "motion", "minutes": 8, "answers": [0, 2, 1], "figure": { "type": "journey" } },
+        { "id": "newton", "minutes": 10, "answers": [2, 0, 1], "figure": { "type": "push" } },
+        { "id": "energy", "minutes": 10, "answers": [1, 2, 0], "figure": { "type": "fall" } },
+        { "id": "waves", "minutes": 8, "answers": [1, 0, 2], "figure": { "type": "wave" } },
+        { "id": "light", "minutes": 8, "answers": [2, 0, 1], "figure": { "type": "mirror" } }
+      ]
+    },
+    {
+      "id": "economics",
+      "image": "img/course-economics.webp",
+      "lessons": [
+        { "id": "basics", "minutes": 8, "answers": [1, 0, 2], "figure": { "type": "choice" } },
+        { "id": "supply", "minutes": 10, "answers": [2, 0, 1], "figure": { "type": "market" } },
+        { "id": "equilibrium", "minutes": 8, "answers": [0, 1, 2], "figure": { "type": "shift" } },
+        { "id": "production", "minutes": 8, "answers": [1, 2, 0], "figure": { "type": "workers" } },
+        { "id": "consumer", "minutes": 8, "answers": [2, 0, 1], "figure": { "type": "glasses" } }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-text="home.page">EduSetu: free lessons in five languages</title>
+  <meta name="description" content="Free algebra, physics and economics lessons in English, Hindi, Bengali, Tamil and Telugu. They can be read aloud, and they keep working without the internet." data-text-content="home.lead">
+  <meta name="theme-color" content="#d63384">
+  <link rel="icon" href="img/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="img/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/early.js"></script>
+  <script type="module" src="js/pages/home.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-text="nav.skip">Skip to the main part</a>
+  <header id="header" class="site-header"></header>
+  <main id="main" tabindex="-1">
+    <section class="hero">
+      <div class="hero-text">
+        <h1 data-text="home.title">Learn in the language you think in</h1>
+        <p class="lead" data-text="home.lead">Free algebra, physics and economics lessons in English, Hindi, Bengali, Tamil and Telugu. They can be read aloud, and they keep working without the internet.</p>
+        <p><a id="start" class="button big" href="courses.html" data-text="home.start">Start learning</a></p>
+      </div>
+      <div class="bridge">
+      <svg class="bridge-drawing" viewBox="-600 0 2400 400" aria-hidden="true">
+        <circle class="sun" cx="600" cy="318" r="128"/>
+        <path class="hills" d="M-600 318V268Q-420 214 -240 262T100 248T420 276T760 262T1120 244T1440 266T1800 250V318z"/>
+        <path class="hanger" d="M290 64V318M330 85V318M370 102V318M410 118V318M450 130V318M490 139V318M530 146V318M570 149V318M610 150V318M650 148V318M690 143V318M730 135V318M770 124V318M810 110V318M850 94V318M890 74V318"/>
+        <path class="cable" d="M-60 318Q170 236 250 40Q600 260 950 40Q1030 236 1260 318"/>
+        <path class="water" d="M-600 332H1800V400H-600z"/>
+        <path class="ripples" d="M330 352h70M430 366h110M640 350h90M770 368h70M60 356h90M1060 354h80M1180 370h100M-160 366h90"/>
+        <g class="pencil"><path class="p1" d="M232 88h12v300h-12z"/><path class="p2" d="M244 88h12v300h-12z"/><path class="p3" d="M256 88h12v300h-12z"/><path class="wood" d="M232 88L250 38L268 88Q262 82 256 88Q250 82 244 88Q238 82 232 88z"/><path class="lead" d="M244 55L250 38L256 55z"/></g>
+        <g class="pencil"><path class="p1" d="M932 88h12v300h-12z"/><path class="p2" d="M944 88h12v300h-12z"/><path class="p3" d="M956 88h12v300h-12z"/><path class="wood" d="M932 88L950 38L968 88Q962 82 956 88Q950 82 944 88Q938 82 932 88z"/><path class="lead" d="M944 55L950 38L956 55z"/></g>
+        <path class="deck" d="M-600 318H1800V332H-600z"/>
+        <g><rect x="390" y="283" width="11" height="17" rx="4" class="bag"/><path class="legs" d="M403 300L397 317M408 300L414 317"/><rect x="398" y="281" width="15" height="22" rx="6" class="shirt1"/><circle cx="406" cy="271" r="8.5" class="skin1"/><path class="hair" d="M397 272a9 9.5 0 0 1 18 -2q-7 -1 -10 -4q-3 5 -8 6z"/></g>
+        <g><path class="legs" d="M533 300L547 301L550 313"/><rect x="526" y="277" width="14" height="24" rx="6" class="shirt2"/><path class="arm" d="M534 284L543 294"/><circle cx="535" cy="267" r="8.5" class="skin2"/><path class="hair" d="M526 268a9 9.5 0 0 1 18 -2q-7 -1 -10 -4q-3 5 -8 6z"/><circle cx="531" cy="304" r="13" class="wheel"/><circle cx="549" cy="314" r="4" class="wheel"/><path class="wheel" d="M521 280v22"/></g>
+        <g><path class="cane" d="M672 291L692 317"/><path class="arm" d="M664 286L673 292"/><path class="legs" d="M660 300L654 317M665 300L671 317"/><rect x="655" y="281" width="15" height="22" rx="6" class="shirt3"/><circle cx="663" cy="271" r="8.5" class="skin3"/><path class="hair" d="M654 272a9 9.5 0 0 1 18 -2q-7 -1 -10 -4q-3 5 -8 6z"/></g>
+        <g><path class="arm" d="M797 288L809 290"/><path class="legs" d="M793 300L787 317M798 300L804 317"/><rect x="788" y="281" width="15" height="22" rx="6" class="shirt4"/><circle cx="796" cy="271" r="8.5" class="skin1"/><path class="hair" d="M787 272a9 9.5 0 0 1 18 -2q-7 -1 -10 -4q-3 5 -8 6z"/></g><path class="page-of-book" d="M806 284l9 3l9 -5v10l-9 5l-9 -3z"/>
+      </svg>
+        <p id="choose-language" class="bridge-label" data-text="home.choose">Choose your language</p>
+        <div id="languages" class="lanterns" role="group" aria-labelledby="choose-language"></div>
+      </div>
+    </section>
+
+    <section class="part">
+      <h2 data-text="home.coursesTitle">Three courses, fifteen short lessons</h2>
+      <p class="part-lead" data-text="home.coursesText">Every lesson has a clear explanation, a picture you can change, a worked example and a short quiz.</p>
+      <ul id="course-cards" class="course-cards"></ul>
+    </section>
+
+    <section class="part band">
+      <div class="fit">
+        <div>
+          <h2 data-text="home.fitTitle">Make the page fit you</h2>
+          <p class="part-lead" data-text="home.fitText">Change these and watch the page change. Your choices are kept for next time.</p>
+          <div id="sample" class="card sample">
+            <h3 data-text="home.sampleTitle">Why does a ball stop rolling?</h3>
+            <p data-text="home.sampleText">A ball rolling on the ground slows down and stops. It isn't getting tired. The ground rubs against it, and that rubbing is a force called friction.</p>
+          </div>
+        </div>
+        <div id="fit-controls" class="fit-controls" data-no-read></div>
+      </div>
+    </section>
+
+    <section class="part two-columns">
+      <div>
+        <h2 data-text="home.helperTitle">Stuck? Ask the study helper</h2>
+        <p data-text="home.helperText">Type or say a question, and it finds the answer in the lessons. It can also solve an equation step by step. Everything happens on your device.</p>
+        <ul id="questions" class="chips" data-no-read></ul>
+      </div>
+      <div>
+        <h2 data-text="home.offlineTitle">Ready for slow or no internet</h2>
+        <p data-text="home.offlineText">Your first visit saves every lesson on your device, in all five languages. It takes about 1 MB. After that, the site opens even without a connection.</p>
+        <p id="offline-state" class="offline-state"></p>
+      </div>
+    </section>
+  </main>
+  <footer id="footer" class="site-footer"></footer>
+  <noscript><p class="status">EduSetu needs JavaScript to show its lessons.</p></noscript>
+</body>
+</html>

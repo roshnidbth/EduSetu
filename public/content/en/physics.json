@@ -1,0 +1,92 @@
+{
+  "subject": "Science",
+  "title": "Physics",
+  "about": "Find out how things move, why they stop, and what sound and light do.",
+  "lessons": {
+    "motion": {
+      "title": "Introduction to motion",
+      "intro": "When you say a bus is fast, what do you mean? Physics needs a number, so let's measure motion.",
+      "sections": [
+        { "h": "Distance and displacement", "p": ["**Distance** is how much ground you cover. **Displacement** is how far you are from where you started, in a straight line, and in which direction.", "Walk 3 m east and then 3 m back. Your distance is 6 m, but your displacement is 0."] },
+        { "h": "Speed and velocity", "p": ["**Speed** = distance ÷ time. If you run 100 m in 20 seconds, your average speed is 5 m/s.", "**Velocity** is speed with a direction, such as 5 m/s to the north."] },
+        { "h": "Acceleration", "p": ["**Acceleration** tells you how quickly velocity changes. It is the change in velocity ÷ time.", "A scooter that goes from 0 to 10 m/s in 5 seconds accelerates at 2 m/s²."] }
+      ],
+      "figure": { "do": "Change the speed and watch the line get steeper.", "speed": "Speed (m/s)", "time": "Time (s)", "distance": "Distance (m)", "result": "At {v} m/s you cover {d} m in 10 seconds." },
+      "example": { "q": "A train travels 180 km in 3 hours. What is its average speed in km/h and in m/s?", "steps": ["Speed = 180 ÷ 3 = 60 km/h.", "1 km is 1,000 m, and 1 hour is 3,600 seconds.", "60 × 1,000 ÷ 3,600 is about 16.7 m/s."] },
+      "points": ["Speed = distance ÷ time.", "Velocity is speed with a direction.", "Acceleration = change in velocity ÷ time."],
+      "quiz": [
+        { "q": "You walk 4 m forward and 4 m back. What is your displacement?", "a": ["0 m", "4 m", "8 m"], "why": "You end where you started, so the displacement is zero. The distance is 8 m." },
+        { "q": "A cyclist covers 60 m in 12 seconds. What is the speed?", "a": ["72 m/s", "0.2 m/s", "5 m/s"], "why": "60 ÷ 12 = 5 m/s." },
+        { "q": "A car goes from 10 m/s to 20 m/s in 5 seconds. What is its acceleration?", "a": ["4 m/s²", "2 m/s²", "10 m/s²"], "why": "The velocity changes by 10 m/s, and 10 ÷ 5 = 2 m/s²." }
+      ]
+    },
+    "newton": {
+      "title": "Newton's laws of motion",
+      "intro": "Why do you fall forward when a bus brakes? Isaac Newton answered this more than 300 years ago with three laws.",
+      "sections": [
+        { "h": "First law: things keep doing what they are doing", "p": ["An object at rest stays at rest, and a moving object keeps the same velocity, unless a net force acts on it. This is called **inertia**. When the bus brakes, your body keeps moving forward.", "A ball rolling on the ground does stop, but not by itself. **Friction**, the rubbing between the ball and the ground, is a force that slows it down."] },
+        { "h": "Second law: force = mass × acceleration", "p": ["**F = ma**. A bigger force gives more acceleration. A bigger mass gives less.", "To give a 2 kg box an acceleration of 3 m/s², you need a net force of 6 newtons (N)."] },
+        { "h": "Third law: forces come in pairs", "p": ["If you push on something, it pushes back on you just as hard, in the opposite direction.", "A rocket pushes gas down, and the gas pushes the rocket up."] }
+      ],
+      "figure": { "do": "Push a 10 kg box. Friction can hold back up to 20 N.", "push": "Your push (N)", "you": "Push", "friction": "Friction", "still": "Friction cancels your push of {f} N, so the box stays still.", "moving": "Net force: {f} − 20 = {n} N. Acceleration: {n} ÷ 10 = {a} m/s²." },
+      "example": { "q": "A net force of 20 N acts on a 4 kg trolley. What is its acceleration?", "steps": ["From F = ma, a = F ÷ m.", "a = 20 ÷ 4 = 5.", "The acceleration is 5 m/s²."] },
+      "points": ["With no net force, velocity does not change.", "F = ma.", "Every push has an equal push back."],
+      "quiz": [
+        { "q": "A ball rolling on a floor slows down. Why?", "a": ["It runs out of force", "Its mass gets bigger", "Friction acts on it"], "why": "Moving things don't need a force to keep going. Friction is the force that slows the ball." },
+        { "q": "What net force gives a 5 kg box an acceleration of 2 m/s²?", "a": ["10 N", "2.5 N", "7 N"], "why": "F = ma = 5 × 2 = 10 N." },
+        { "q": "You push a wall with 50 N. What does the wall do?", "a": ["Nothing", "It pushes back with 50 N", "It pushes back with 100 N"], "why": "The two forces in a pair are equal and opposite." }
+      ]
+    },
+    "energy": {
+      "title": "Work and energy",
+      "intro": "Holding a heavy bag still makes you tired. Yet in physics you do no work on the bag. Here is why.",
+      "sections": [
+        { "h": "Work", "p": ["**Work** is done when a force moves something in the direction of the force. Work = force × distance, and it is measured in joules (J).", "If the bag doesn't move, the distance is zero, so the work is zero."] },
+        { "h": "Two kinds of energy", "p": ["Moving things have **kinetic energy**: ½mv². If the speed doubles, the kinetic energy becomes four times as big.", "Things that have been lifted have **potential energy**: mgh. Here m is the mass, h is the height, and g is about 10 m/s² on Earth."] },
+        { "h": "Energy changes form", "p": ["Energy is never made or destroyed. It only changes from one form to another.", "If we ignore the air, a falling ball loses potential energy and gains the same amount of kinetic energy."] }
+      ],
+      "figure": { "do": "A 1 kg ball falls from 10 m. Change its height.", "height": "Height (m)", "potential": "Potential", "kinetic": "Kinetic", "result": "At {h} m: {p} J potential + {k} J kinetic = 100 J." },
+      "example": { "q": "You lift a 3 kg bag onto a shelf 2 m high. How much work do you do? Use g = 10 m/s².", "steps": ["The force you need is the bag's weight: mg = 3 × 10 = 30 N.", "Work = force × distance = 30 × 2 = 60 J.", "The bag now has 60 J more potential energy."] },
+      "points": ["Work = force × distance.", "Moving things have kinetic energy. Lifted things have potential energy.", "Energy changes form, but the total stays the same."],
+      "quiz": [
+        { "q": "You push a wall hard for a minute and it doesn't move. How much work have you done on the wall?", "a": ["A lot", "None", "It depends on how strong you are"], "why": "The wall moved 0 m, and any force × 0 = 0." },
+        { "q": "A scooter doubles its speed. What happens to its kinetic energy?", "a": ["It doubles", "It stays the same", "It becomes four times as big"], "why": "Kinetic energy depends on v², and 2² = 4." },
+        { "q": "A mango falls from a tree. What is most of its energy just before it lands?", "a": ["Kinetic", "Potential", "Its energy is gone"], "why": "The potential energy it had at the top has changed into kinetic energy." }
+      ]
+    },
+    "waves": {
+      "title": "Waves and sound",
+      "intro": "Drop a stone in a pond and ripples spread out. The ripples travel, but the water mostly just goes up and down. That is a wave.",
+      "sections": [
+        { "h": "What a wave carries", "p": ["A **wave** carries energy from one place to another without carrying the material along.", "In a ripple, the water moves up and down while the wave moves across. In sound, the air moves back and forth along the path of the wave."] },
+        { "h": "Measuring a wave", "p": ["**Amplitude** is how far it swings from the middle. **Wavelength** is the distance from one crest to the next. **Frequency** is how many waves pass each second, in hertz (Hz).", "Wave speed = frequency × wavelength."] },
+        { "h": "Sound", "p": ["Sound needs something to travel through, such as air, water or metal. It can't travel through empty space.", "A higher frequency gives a higher **pitch**, and a bigger amplitude gives a louder sound. In air, sound travels about 340 metres every second."] }
+      ],
+      "figure": { "do": "Change the wave and see what you would hear.", "frequency": "Frequency", "amplitude": "Amplitude", "wavelength": "Wavelength", "pitch": ["low", "medium", "high"], "loudness": ["soft", "medium", "loud"], "result": "Pitch: {pitch}. Loudness: {loudness}." },
+      "example": { "q": "You see lightning and hear the thunder 3 seconds later. How far away was the lightning?", "steps": ["Light reaches you almost at once, so 3 seconds is how long the sound took.", "Distance = speed × time = 340 × 3 = 1,020 m.", "The lightning was about 1 km away."] },
+      "points": ["A wave carries energy, not material.", "Wave speed = frequency × wavelength.", "Higher frequency: higher pitch. Bigger amplitude: louder sound."],
+      "quiz": [
+        { "q": "Why can't you hear sound in space?", "a": ["It is too cold", "There is almost nothing for it to travel through", "Space is too dark"], "why": "Sound needs a material, such as air, to travel through." },
+        { "q": "You turn up the volume of a song. What gets bigger?", "a": ["The amplitude", "The frequency", "The speed of the sound"], "why": "A louder sound has a bigger amplitude." },
+        { "q": "A wave has a frequency of 5 Hz and a wavelength of 2 m. What is its speed?", "a": ["2.5 m/s", "7 m/s", "10 m/s"], "why": "5 × 2 = 10 m/s." }
+      ]
+    },
+    "light": {
+      "title": "Light and optics",
+      "intro": "A straw in a glass of water looks bent. The straw is fine. It is the light that bends.",
+      "sections": [
+        { "h": "Light travels in straight lines", "p": ["You see things because light from them reaches your eyes. In empty space, light covers about 300,000 km every second."] },
+        { "h": "Reflection", "p": ["When light hits a mirror, it bounces off. This is **reflection**. The angle it comes in at equals the angle it leaves at.", "Both angles are measured from the **normal**, a line at right angles to the mirror."] },
+        { "h": "Refraction", "p": ["Light slows down when it goes from air into water or glass. If it enters at a slant, it changes direction. This is **refraction**, and it is why the straw looks bent.", "Lenses use refraction. A lens that is thick in the middle brings light together, like a magnifying glass. A lens that is thin in the middle spreads light out."] }
+      ],
+      "figure": { "do": "Change the angle of the light.", "angle": "Angle (°)", "mirror": "Mirror", "normal": "Normal", "result": "The light comes in at {a}° and leaves at {a}°." },
+      "example": { "q": "A ray of light makes an angle of 30° with the surface of a mirror. What is the angle of reflection?", "steps": ["Angles are measured from the normal, which is at 90° to the mirror.", "The angle of incidence is 90° − 30° = 60°.", "The angle of reflection is the same: 60°."] },
+      "points": ["Angle in = angle out, measured from the normal.", "Light bends when it enters another material at a slant.", "Lenses use this bending to make images."],
+      "quiz": [
+        { "q": "Light hits a mirror at 40° from the normal. At what angle does it leave?", "a": ["50°", "80°", "40°"], "why": "The angle of reflection equals the angle of incidence." },
+        { "q": "Why does a pool look less deep than it is?", "a": ["Light bends as it leaves the water", "The water squeezes the floor", "The floor works like a mirror"], "why": "Light from the floor bends at the surface, so the floor seems higher than it is." },
+        { "q": "Which lens brings light together?", "a": ["One that is thin in the middle", "One that is thick in the middle", "A flat sheet of glass"], "why": "It is called a convex lens. A magnifying glass is one." }
+      ]
+    }
+  }
+}

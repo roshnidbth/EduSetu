@@ -1,0 +1,92 @@
+{
+  "subject": "Economics",
+  "title": "Production and Consumption",
+  "about": "See how people, shops and factories choose, and how prices are made.",
+  "lessons": {
+    "basics": {
+      "title": "Introduction to economics",
+      "intro": "You have ₹100, but you want more than ₹100 can buy. Economics begins with that small problem.",
+      "sections": [
+        { "h": "Scarcity", "p": ["People want many things, but money, time and materials are limited. This is called **scarcity**, and it forces us to choose."] },
+        { "h": "Opportunity cost", "p": ["When you choose one thing, you give up another. The best thing you give up is the **opportunity cost**.", "If you play cricket for an hour instead of studying, the opportunity cost is that hour of study."] },
+        { "h": "Three big questions", "p": ["Every society has to decide what to make, how to make it and who gets it. Families, shops and governments all help to decide."] }
+      ],
+      "figure": { "do": "You have ₹100. A snack costs ₹20 and a pen costs ₹10.", "snacks": "Snacks", "pens": "Pens", "result": "Snacks: {n}. Pens you can still buy: {p}. Each snack costs you 2 pens." },
+      "example": { "q": "On Sunday, Asha can earn ₹300 at her uncle's shop or go to a cricket match. The ticket costs ₹150. What does the match really cost her?", "steps": ["The ticket costs ₹150.", "She also gives up the ₹300 she could have earned.", "So the match really costs her 150 + 300 = ₹450."] },
+      "points": ["Resources are limited, so we have to choose.", "Opportunity cost is the best thing you give up.", "Economics studies how people make these choices."],
+      "quiz": [
+        { "q": "What does scarcity mean?", "a": ["Nobody has any money", "Resources are limited, but wants are many", "All the shops are closed"], "why": "Even rich people and rich countries have limits, so everyone has to choose." },
+        { "q": "You watch a film instead of sleeping. What is the opportunity cost?", "a": ["The sleep you missed", "The film", "Nothing"], "why": "Sleep is the thing you gave up." },
+        { "q": "Which question does every society have to answer?", "a": ["Which building is the tallest?", "Who wins the match?", "What should be made, and for whom?"], "why": "Making goods and sharing them out are the basic economic choices." }
+      ]
+    },
+    "supply": {
+      "title": "Supply and demand",
+      "intro": "In May, mangoes are everywhere and cheap. In March, they cost a lot. Supply and demand explain why.",
+      "sections": [
+        { "h": "Demand", "p": ["**Demand** is how much people want to buy at each price. When the price goes up, people usually buy less. This is the law of demand."] },
+        { "h": "Supply", "p": ["**Supply** is how much sellers are ready to sell at each price. When the price goes up, selling pays better, so they usually bring more."] },
+        { "h": "When everything shifts", "p": ["Price is not the only thing that matters. A heat wave makes people want more cold drinks at every price, so demand goes up.", "A good harvest brings more mangoes to the market at every price, so supply goes up."] }
+      ],
+      "figure": { "do": "Change the price of mangoes.", "price": "Price (₹ per kg)", "quantity": "Quantity (kg)", "demand": "Demand", "supply": "Supply", "result": "At ₹{p}, buyers want {d} kg and sellers bring {s} kg." },
+      "example": { "q": "At ₹40 a kilo, people buy 80 kg of tomatoes a day. At ₹60, they buy 50 kg. Does the seller take in more money after the price goes up?", "steps": ["At ₹40: 40 × 80 = ₹3,200.", "At ₹60: 60 × 50 = ₹3,000.", "No. The seller takes in ₹200 less, because people buy fewer tomatoes."] },
+      "points": ["When the price goes up, people usually buy less.", "When the price goes up, sellers usually offer more.", "Other things, such as the weather, can change demand or supply at every price."],
+      "quiz": [
+        { "q": "The price of pens goes up. What usually happens?", "a": ["People buy more pens", "Nothing changes", "People buy fewer pens"], "why": "That is the law of demand." },
+        { "q": "A flood damages the onion crop. What changes first?", "a": ["The supply of onions", "The demand for onions", "Nothing changes"], "why": "Fewer onions reach the market, so supply falls." },
+        { "q": "The price of onions has gone up. What will farmers probably do next season?", "a": ["Grow fewer onions", "Grow more onions", "Stop farming"], "why": "At a higher price, growing onions pays better." }
+      ]
+    },
+    "equilibrium": {
+      "title": "Market equilibrium",
+      "intro": "Nobody announces the price of tomatoes at a street market. Yet by evening most sellers ask for about the same. How?",
+      "sections": [
+        { "h": "Where buyers and sellers agree", "p": ["At one price, the amount people want to buy is exactly the amount sellers want to sell. This is the **equilibrium** price."] },
+        { "h": "Too high or too low", "p": ["If the price is too high, sellers are left with goods that nobody buys. This is a **surplus**, and it pushes the price down.", "If the price is too low, the goods run out. This is a **shortage**, and it pushes the price up."] },
+        { "h": "When things change", "p": ["Before Diwali, more people want sweets. Demand goes up, so both the price and the amount sold usually go up."] }
+      ],
+      "figure": { "do": "Change how much people want mangoes and watch the meeting point.", "level": "Demand", "price": "Price (₹ per kg)", "quantity": "Quantity (kg)", "demand": "Demand", "supply": "Supply", "result": "The price settles at ₹{p}, and {q} kg are sold." },
+      "example": { "q": "Buyers want 100 − 2p kilos and sellers offer 3p kilos, where p is the price in rupees. Find the equilibrium price.", "steps": ["At equilibrium both amounts are equal: 100 − 2p = 3p.", "Add 2p to both sides: 100 = 5p, so p = 20.", "The price is ₹20, and 3 × 20 = 60 kg are sold."] },
+      "points": ["At the equilibrium price, buyers want exactly what sellers offer.", "A surplus pushes the price down. A shortage pushes it up.", "When demand or supply changes, the equilibrium moves."],
+      "quiz": [
+        { "q": "At ₹50 sellers bring 90 kg, but people want only 60 kg. What is this?", "a": ["A surplus of 30 kg", "A shortage of 30 kg", "Equilibrium"], "why": "Sellers have 90 − 60 = 30 kg left over." },
+        { "q": "There is a shortage of umbrellas. What will the price probably do?", "a": ["Go down", "Go up", "Stay exactly the same"], "why": "Many buyers want the few umbrellas there are, so sellers can ask for more." },
+        { "q": "Where is the equilibrium on a graph?", "a": ["Where demand is highest", "Where the price is zero", "Where the demand and supply lines cross"], "why": "At that point, buyers and sellers want the same amount." }
+      ]
+    },
+    "production": {
+      "title": "Production theory",
+      "intro": "One cook in a small kitchen is slow. Two are quicker. Ten would only get in each other's way.",
+      "sections": [
+        { "h": "What goes in and what comes out", "p": ["To make anything you need **inputs**: land, labour (people's work), capital (tools and machines) and someone to organise it all. What you make is the **output**."] },
+        { "h": "Adding one more worker", "p": ["**Marginal product** is the extra output you get from one more worker.", "At first it can rise, because people share the jobs. Later it falls, because they all have to share the same oven. This is called **diminishing returns**."] },
+        { "h": "Costs", "p": ["**Fixed costs**, like rent, stay the same however much you make. **Variable costs**, like flour, grow as you make more.", "Total cost = fixed cost + variable cost."] }
+      ],
+      "figure": { "do": "Add workers to a bakery that has one oven.", "workers": "Workers", "extra": "Extra loaves", "result": "Extra loaves from worker {n}: {m}. Total: {t} loaves." },
+      "example": { "q": "A tea stall pays ₹200 a day in rent. A cup costs ₹4 to make and sells for ₹10. How many cups must it sell in a day to cover its costs?", "steps": ["Each cup leaves 10 − 4 = ₹6.", "That money has to cover the rent: 200 ÷ 6 is about 33.3.", "You can't sell a third of a cup, so the stall needs to sell 34 cups."] },
+      "points": ["The inputs are land, labour, capital and organisation.", "After some point, each extra worker adds less.", "Total cost = fixed cost + variable cost."],
+      "quiz": [
+        { "q": "Which one is a fixed cost for a bakery?", "a": ["Flour", "Rent", "Sugar"], "why": "The rent is the same whether it bakes 10 loaves or 1,000." },
+        { "q": "3 workers make 36 loaves and 4 workers make 45. What is the marginal product of the fourth worker?", "a": ["45 loaves", "11 loaves", "9 loaves"], "why": "45 − 36 = 9." },
+        { "q": "Why does the marginal product start to fall?", "a": ["Workers share the same space and machines", "People stop liking bread", "The rent goes up"], "why": "With only one oven, extra workers spend more time waiting." }
+      ]
+    },
+    "consumer": {
+      "title": "Consumer behaviour",
+      "intro": "The first glass of cold lassi on a hot day is wonderful. The fourth, not so much. Economists built a theory on that.",
+      "sections": [
+        { "h": "Utility", "p": ["**Utility** is the satisfaction you get from using something. The extra satisfaction from one more is the **marginal utility**.", "Usually each extra one gives you less than the one before. This is the law of diminishing marginal utility."] },
+        { "h": "Your budget", "p": ["What you can buy depends on your money and on prices. That limit is your **budget**. With ₹60 and lassi at ₹20, you can buy at most 3 glasses."] },
+        { "h": "Choosing well", "p": ["A careful buyer keeps buying until the next one is no longer worth its price.", "To compare two things, look at the satisfaction you get for each rupee."] }
+      ],
+      "figure": { "do": "Drink one more glass of lassi.", "glasses": "Glasses", "extra": "Extra satisfaction", "result": "Extra points from glass {n}: {m}. Total: {t} points." },
+      "example": { "q": "A ₹20 juice gives you 40 points of satisfaction. A ₹50 ice cream gives you 75. Which one gives more for each rupee?", "steps": ["Juice: 40 ÷ 20 = 2 points for each rupee.", "Ice cream: 75 ÷ 50 = 1.5 points for each rupee.", "The juice gives more for each rupee, even though the ice cream gives more points in total."] },
+      "points": ["Each extra one usually gives less satisfaction.", "Your budget and the prices limit what you can buy.", "Compare the satisfaction you get for each rupee."],
+      "quiz": [
+        { "q": "You eat four laddoos one after another. Which one probably gives the least extra satisfaction?", "a": ["The first", "The second", "The fourth"], "why": "Marginal utility gets smaller with each one." },
+        { "q": "You have ₹100 and a ticket costs ₹30. How many tickets can you buy?", "a": ["3", "4", "30"], "why": "3 × 30 = 90, and the ₹10 left is not enough for another one." },
+        { "q": "A pen is worth ₹15 to you, but it costs ₹20. What should a careful buyer do?", "a": ["Buy it", "Not buy it", "Buy two"], "why": "It costs more than it is worth to you." }
+      ]
+    }
+  }
+}
